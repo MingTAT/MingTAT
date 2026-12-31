@@ -1,5 +1,1 @@
-# The long way from A to B.
-
-I build small, interactive tools to understand how things work.
-
-[TimeLab](https://mingtat.github.io/ProjectEuler/) · [ChooTrace](https://mingtat.github.io/chootrace/replay.html?v=1.2.0&lang=en&demo=checkout)
+<p><img src="assets/long-way.png" width="100%" align="top" alt="MingTAT — The long way from A to B. I build small, interactive tools to understand how things work."><a href="https://mingtat.github.io/ProjectEuler/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MingTAT/MingTAT/main/assets/timelab-still.png"><img src="assets/timelab.png" width="100%" align="top" alt="Play TimeLab — Case 15, 2016–2026. Six jobs. Two cores. You choose the order."></picture></a><a href="https://mingtat.github.io/chootrace/replay.html?v=1.2.0&amp;lang=en&amp;demo=checkout"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MingTAT/MingTAT/main/assets/chootrace-still.png"><img src="assets/chootrace.png" width="100%" align="top" alt="Replay ChooTrace — Checkout took 2.4 seconds and succeeded. Which call failed?"></picture></a></p>
